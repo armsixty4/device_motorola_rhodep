@@ -21,8 +21,6 @@ PRODUCT_SHIPPING_API_LEVEL := 31
 # Inherit from motorola sm6375-common
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
-# Motorola Framework
-$(call inherit-product, $(LOCAL_PATH)/moto-framework/moto-framework.mk)
 
 # Overlays
 PRODUCT_PACKAGES += \
@@ -111,5 +109,7 @@ PRODUCT_PACKAGE_OVERLAYS += \
 # Camera extension for torch slider
 $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.bangkk)
 
-# Motorola Camera
-$(call inherit-product, vendor/motorola/camera/camera.mk)
+# Moto Camera 4
+TARGET_MOTCAMERA4 := rhodep
+
+$(call inherit-product, vendor/motorola/MotCamera4-sm6375/motcamera4.mk)
