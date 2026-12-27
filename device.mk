@@ -107,3 +107,6 @@ PRODUCT_PACKAGE_OVERLAYS += \
 
 # Camera extension for torch slider
 $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.bangkk)
+
+# Motorola Camera
+$(call inherit-product, vendor/motorola/camera/camera.mk)
