@@ -4,7 +4,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/halcyon_rhodep.mk
+    $(LOCAL_DIR)/voltage_rhodep.mk
 
 COMMON_LUNCH_CHOICES := \
-    halcyon_rhodep-cp2a-userdebug
+    voltage_rhodep-cp2a-userdebug

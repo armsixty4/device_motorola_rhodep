@@ -14,14 +14,14 @@ $(call inherit-product, device/motorola/rhodep/device.mk)
 ifeq ($(TARGET_BUILD_VARIANT),userdebug)
 WITH_ADB_INSECURE := true
 endif
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/voltage/config/common_full_phone.mk)
 
 ifeq ($(TARGET_BUILD_VARIANT),userdebug)
 PRODUCT_NOT_DEBUGGABLE_IN_USERDEBUG :=
 PRODUCT_SYSTEM_PROPERTIES += persist.sys.usb.config=adb
 endif
 
-PRODUCT_NAME := lineage_rhodep
+PRODUCT_NAME := voltage_rhodep
 PRODUCT_DEVICE := rhodep
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
